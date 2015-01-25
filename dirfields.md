@@ -1,4 +1,3 @@
-## dirfields
 This little plugin adds a field for each directory of its original path to a
 media file. For example, if you import the following file:
 ```
