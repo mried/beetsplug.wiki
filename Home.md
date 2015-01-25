@@ -3,3 +3,4 @@ stable so use them at your own risk...
 
 Currently the following plugins are available:
 * [[dirfields]]: Adds a field for each directory of its original path.
+* [[regexfilefilter]]: Filter the files to import using regular expressions
